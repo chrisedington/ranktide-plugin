@@ -59,6 +59,10 @@ You need a Ranktide account. Ranktide is priced by usage credits: research, rank
 - SEO project setup
 - SEO report
 
+## Data and connected services
+
+The plugin connects to Ranktide. Skills can use your client’s web search or browser to read public pages for evidence, including in Link Prospecting and SEO Audit. Ranktide uses DataForSEO for live search data and reads Google reports from the properties you connect. Fixes can optionally send deployed URLs to IndexNow. The [privacy policy](https://ranktide.io/privacy) covers the providers and how Ranktide stores workspace data.
+
 ## Links
 
 - [Ranktide](https://ranktide.io)

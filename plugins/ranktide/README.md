@@ -1,8 +1,6 @@
-# Ranktide for Grok Bot and Cursor
+# Ranktide for AI agents
 
-SEO made simple.
-
-Ranktide gives your agent real SEO data and guided workflows, so its advice is grounded in your website instead of generic recommendations.
+Connect your agent to Ranktide to research keywords, audit sites, and work with your saved SEO data. This repository contains the Ranktide plugin, its skills, and the connection to the hosted Ranktide MCP server.
 
 ## What you can do
 
@@ -14,13 +12,23 @@ Ranktide gives your agent real SEO data and guided workflows, so its advice is g
 - Work with Google Search Console and Analytics data
 - Research AI prompts and track brand mentions, citations, and competitors
 
-The plugin includes twelve skills that guide your agent through complete SEO workflows, plus the hosted Ranktide MCP server for live data and project management.
-
 ## Connect
 
-Install Ranktide from the Grok Bot or Cursor marketplace. The first time your agent uses a Ranktide tool, follow the OAuth prompt to sign in and approve the connection. There is no API key to configure.
+In Claude Code, run:
 
-To check the connection without using credits, ask: "Use Ranktide to check my connection and list my projects."
+```text
+/plugin install ranktide --marketplace chrisedington/ranktide-plugin
+```
+
+In Codex, add this marketplace, then select **Ranktide** under **Plugins**:
+
+```sh
+codex plugin marketplace add chrisedington/ranktide-plugin
+```
+
+For Cursor, ChatGPT, and other clients, see the [agent setup guide](https://ranktide.io/docs/agent-setup).
+
+The first time your agent uses Ranktide, sign in and choose your workspace. To check the connection without using credits, ask "Use Ranktide to check my connection and list my projects."
 
 ## Plans
 
@@ -39,6 +47,7 @@ You need a Ranktide account. Ranktide is priced by usage credits: research, rank
 
 - AI prompt research
 - AI visibility audit
+- Apply fixes
 - Competitive landscape
 - Competitor analysis
 - Keyword clustering
@@ -50,11 +59,16 @@ You need a Ranktide account. Ranktide is priced by usage credits: research, rank
 - SEO project setup
 - SEO report
 
+## Data and connected services
+
+The plugin connects to Ranktide. Skills can use your client’s web search or browser to read public pages for evidence, including in Link Prospecting and SEO Audit. Ranktide uses DataForSEO for live search data and reads Google reports from the properties you connect. Fixes can optionally send deployed URLs to IndexNow. The [privacy policy](https://ranktide.io/privacy) covers the providers and how Ranktide stores workspace data.
+
 ## Links
 
 - [Ranktide](https://ranktide.io)
 - [Documentation](https://ranktide.io/docs)
 - [MCP documentation](https://ranktide.io/docs/mcp)
+- [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.ranktide%2Fseo/versions/latest)
 - [Privacy policy](https://ranktide.io/privacy)
 - [Terms](https://ranktide.io/terms)
 - [Support](https://ranktide.io/support)
