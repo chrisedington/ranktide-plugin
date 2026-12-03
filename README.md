@@ -64,6 +64,7 @@ You need a Ranktide account. Ranktide is priced by usage credits: research, rank
 - [Ranktide](https://ranktide.io)
 - [Documentation](https://ranktide.io/docs)
 - [MCP documentation](https://ranktide.io/docs/mcp)
+- [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.ranktide%2Fseo/versions/latest)
 - [Privacy policy](https://ranktide.io/privacy)
 - [Terms](https://ranktide.io/terms)
 - [Support](https://ranktide.io/support)
