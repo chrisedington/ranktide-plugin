@@ -1,6 +1,8 @@
 # Ranktide for AI agents
 
-Connect your agent to Ranktide to research keywords, audit sites, and work with your saved SEO data. This repository contains the Ranktide plugin, its skills, and the connection to the hosted Ranktide MCP server.
+SEO made simple.
+
+Ranktide gives your agent real SEO data and guided workflows, so its advice is grounded in your website instead of generic recommendations.
 
 ## What you can do
 
@@ -12,23 +14,20 @@ Connect your agent to Ranktide to research keywords, audit sites, and work with 
 - Work with Google Search Console and Analytics data
 - Research AI prompts and track brand mentions, citations, and competitors
 
+The plugin includes fourteen skills for SEO workflows, plus the hosted Ranktide MCP server for live data and project management.
+
 ## Connect
 
-In Claude Code, run:
+Use the [agent setup guide](https://ranktide.io/docs/agent-setup) for your app.
+The first time your agent uses a Ranktide tool, follow the sign-in prompt to connect your workspace. You don't need an API key.
+
+In Claude Code, install the plugin from this marketplace:
 
 ```text
 /plugin install ranktide --marketplace chrisedington/ranktide-plugin
 ```
 
-In Codex, add this marketplace, then select **Ranktide** under **Plugins**:
-
-```sh
-codex plugin marketplace add chrisedington/ranktide-plugin
-```
-
-For Cursor, ChatGPT, and other clients, see the [agent setup guide](https://ranktide.io/docs/agent-setup).
-
-The first time your agent uses Ranktide, sign in and choose your workspace. To check the connection without using credits, ask "Use Ranktide to check my connection and list my projects."
+To check the connection without using credits, ask: "Use Ranktide to check my connection and list my projects."
 
 ## Plans
 
@@ -50,6 +49,7 @@ You need a Ranktide account. Ranktide is priced by usage credits: research, rank
 - Apply fixes
 - Competitive landscape
 - Competitor analysis
+- Content refresh
 - Keyword clustering
 - Keyword research
 - Link prospecting

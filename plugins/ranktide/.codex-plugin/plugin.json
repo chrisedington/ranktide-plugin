@@ -1,7 +1,7 @@
 {
   "name": "ranktide",
-  "version": "1.0.36",
-  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "version": "1.0.37",
+  "description": "Research keywords and competitors, audit sites, compare draft content, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
   "author": {
     "name": "Ranktide",
     "email": "support@ranktide.io",
@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "Ranktide",
     "shortDescription": "SEO made simple.",
-    "longDescription": "Get found on Google and recommended by AI.\n\nWith the Ranktide plugin, ChatGPT can use SEO data and your saved project context to give advice tailored to your business.\n\nResearch keywords, analyze competitors and backlinks, run technical site audits, and track AI visibility directly in ChatGPT.",
+    "longDescription": "Get found on Google and recommended by AI.\n\nWith the Ranktide plugin, ChatGPT can use SEO data and your saved project context to give advice tailored to your business.\n\nResearch keywords, analyze competitors and backlinks, run technical site audits, compare draft content, and track AI visibility directly in ChatGPT.",
     "developerName": "Ranktide",
     "category": "Productivity",
     "capabilities": [

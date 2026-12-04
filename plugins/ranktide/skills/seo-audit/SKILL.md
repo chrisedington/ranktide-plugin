@@ -71,6 +71,8 @@ Prefer a bounded change that directly fixes a demonstrated problem for searchers
 
 None of these decides on its own: the volume of one sampled query; how easy the fix is; a crawler warning; a hypothetical position-one traffic figure; a navigation or redirect repair with no demonstrated traffic loss. Those belong in the checked table, not the top three. Do not recommend rewriting a page that already ranks near the top for its target query.
 
+If a clear content gap is the leading recommendation, point the user to `content-refresh` with the affected page and query. The skill reuses a saved grade where possible and compares a draft with the same benchmark before publication. When the user asks you to prepare a particular missing section or FAQ for approval, call `draft_content_refresh` with the grade ID and exact gap to get the cost, then use the approved limit to save it in the Fix Queue.
+
 Every shortlist row ends in one of two places: a recommendation, or a row in the report's "What else we checked" table with a real reason. "Later, if sales asks for it" is not a reason; "demand is a quarter of the leading candidate's and the page already ranks seventh" is. For the runner-up, write one sentence on why the leader beats it; that sentence goes in the report.
 
 ### 5. Size the benefit honestly

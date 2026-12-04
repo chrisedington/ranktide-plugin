@@ -9,6 +9,7 @@
     {
       "name": "ranktide",
       "source": "./plugins/ranktide",
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
       "description": "Keyword research, rank tracking, site audits, backlinks and AI visibility data for your agent. Free plan with 1,000 credits; paid plans from $19 a month.",
       "category": "Productivity"
     }
