@@ -9,6 +9,7 @@
     "url": "https://ranktide.io"
   },
   "homepage": "https://ranktide.io",
+  "repository": "https://github.com/chrisedington/ranktide-plugin",
   "privacyPolicyUrl": "https://ranktide.io/privacy",
   "icon": "./assets/icon.png",
   "license": "MIT",
